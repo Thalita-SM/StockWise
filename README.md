@@ -190,7 +190,7 @@ Um trigger cria automaticamente o perfil do usuário na tabela `profiles` após 
 
 ---
 
-## 🎨 Design System
+## Design System
 
 - **Cor primária:** `#00C896` (verde esmeralda)
 - **Perigo/Delete:** `#FF6B6B` (coral)
@@ -203,6 +203,3 @@ Um trigger cria automaticamente o perfil do usuário na tabela `profiles` após 
 ---
 
 Projeto desenvolvido como trabalho acadêtico de desenvolvimento mobile multiplataforma com Flutter e Supabase.
-=======
-# StockWise
->>>>>>> 169bdb9a0fe29df929429a781841ca745ab34600
