@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 StockWise — Documentação do Projeto
 
 Sistema de controle de estoque desenvolvido em **Flutter** com autenticação e banco de dados via **Supabase**.
