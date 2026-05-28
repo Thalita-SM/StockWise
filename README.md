@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 StockWise — Documentação do Projeto
 
 Sistema de controle de estoque desenvolvido em **Flutter** com autenticação e banco de dados via **Supabase**.
@@ -203,3 +204,6 @@ Um trigger cria automaticamente o perfil do usuário na tabela `profiles` após 
 ---
 
 Projeto desenvolvido como trabalho acadêtico de desenvolvimento mobile multiplataforma com Flutter e Supabase.
+=======
+# StockWise
+>>>>>>> 169bdb9a0fe29df929429a781841ca745ab34600
